@@ -14,6 +14,7 @@ These wheels are statically linked and self-contained — no system libraries or
 |---|---|---|---|
 | `lgpio-0.2.2.0-cp313-cp313-linux_aarch64.whl` | 3.13 | aarch64 | Linux ARM64 |
 | `lgpio-0.2.2.0-cp314-cp314-linux_aarch64.whl` | 3.14 | aarch64 | Linux ARM64 |
+| `lgpio-0.2.2.0-cp315-cp315-linux_aarch64.whl` | 3.15 | aarch64 | Linux ARM64 |
 
 ## Installation
 
@@ -31,6 +32,9 @@ pip install https://github.com/adafruit/lgpio-python-wheels/raw/main/wheels/lgpi
 
 # Python 3.14
 pip install https://github.com/adafruit/lgpio-python-wheels/raw/main/wheels/lgpio-0.2.2.0-cp314-cp314-linux_aarch64.whl
+
+# Python 3.15
+pip install https://github.com/adafruit/lgpio-python-wheels/raw/main/wheels/lgpio-0.2.2.0-cp315-cp315-linux_aarch64.whl
 ```
 
 ### Alternative: apt (Raspberry Pi OS only)
